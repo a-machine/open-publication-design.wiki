@@ -1,3 +1,10 @@
+## Setup of files before running
+
+* with Git
+* pre-Git
+
+Other to dos: add screenshots
+
 ## Docsify
 
 To run Docsify in our context we will use Python and a Terminal. You will need to install a version of Python and use a Terminal. 
