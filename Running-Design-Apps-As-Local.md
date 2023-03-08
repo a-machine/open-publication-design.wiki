@@ -24,6 +24,20 @@ Overwrite your local install when updates available.
 
 Unzip the Vivliostyle install in the top level of the directory where you store all your Git repos, so that all the Git repos are one level below your Vivliostyle install. This is because the Localhost server can only access directories in the same directory, or directories below it.
 
+This should look something like this:
+
+`/All my Git repos directory/`
+
+Install here:
+
+Above all Git repo directories...
+
+`/repo1/`
+
+`/repo1/`
+
+`/repo1/`
+
 Once installed launch Vivliostyle from a terminal with:
 
 `./start-webserver`
