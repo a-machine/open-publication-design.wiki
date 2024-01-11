@@ -47,6 +47,10 @@ Above all Git repo directories...
 
 Once installed launch Vivliostyle from a terminal with:
 
+`./start-viewer`
+
+OR
+
 `./start-webserver`
 
 Vivlio will launch at
