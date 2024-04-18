@@ -5,3 +5,4 @@
   * Repo: https://github.com/a-machine/open-publication-design/tree/main/vivlio/examples/colophon 
   * Documentation: https://github.com/a-machine/open-publication-design/issues/2
 * **Multi-column:** Repo: https://github.com/a-machine/open-publication-design/tree/main/vivlio/examples/multicolumn Documentation: https://github.com/a-machine/open-publication-design/issues/3
+  * [Vivliostyle render](https://vivliostyle.vercel.app/#src=https://raw.githubusercontent.com/a-machine/open-publication-design/main/vivlio/examples/mc/index.html) and [CSS code here - TBC](https://github.com/a-machine/open-publication-design).
