@@ -5,4 +5,6 @@
 * Mozilla multi-column layout - https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_multicol_layout
 * W3C spec CSS Multi-column Layout Module Level 2
 [Editor’s Draft](https://www.w3.org/standards/types#ED), 5 October 2021 - https://drafts.csswg.org/css-multicol-2/
+* Page Floats - https://drafts.csswg.org/css-page-floats/
+
 
