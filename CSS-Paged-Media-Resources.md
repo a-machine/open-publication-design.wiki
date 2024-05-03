@@ -7,4 +7,11 @@
 [Editor’s Draft](https://www.w3.org/standards/types#ED), 5 October 2021 - https://drafts.csswg.org/css-multicol-2/
 * Page Floats - https://drafts.csswg.org/css-page-floats/
 
+## Vivliostyle supports
+
+* CSS Multi-column Layout Module Level 1 - https://www.w3.org/TR/css-multicol-1/
+* CSS Paged Media Module Level 3 - https://www.w3.org/TR/css-page-3/
+
+
+
 
