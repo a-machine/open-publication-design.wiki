@@ -9,8 +9,14 @@
 
 ## Vivliostyle supports
 
+More: https://docs.vivliostyle.org/#/supported-css-features
+
 * CSS Multi-column Layout Module Level 1 - https://www.w3.org/TR/css-multicol-1/
 * CSS Paged Media Module Level 3 - https://www.w3.org/TR/css-page-3/
+* CSS Generated Content for Paged Media (GCPM) 3 - https://www.w3.org/TR/css-gcpm-3/
+* CSS Fonts 3 - https://www.w3.org/TR/css-fonts-3/
+* CSS Fragmentation 3 - https://www.w3.org/TR/css-break-3/
+* CSS Text 3 - https://www.w3.org/TR/css-text-3/
 
 
 
